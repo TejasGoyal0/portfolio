@@ -16,39 +16,20 @@ interface Project {
 
 const projects: Project[] = [
   {
-    name: 'Prabhawatt',
+    name: 'Aluminds',
     description:
-      'Architected a Time of Use (TOU) energy management platform integrating Solar and Grid data. Implemented a Web3-based marketplace for decentralized excess energy trading using smart contracts.',
-    period: 'Nov 2024 - Present',
-    technologies: ['Next.js', 'TypeScript', 'LLaMa 3.2', 'Web3.js', 'System Design'],
-    website: 'https://prabhawatt.com',
-    source: 'https://github.com/username/prabhawatt',
+      'SIH\'24 Winning Project - MI based project for quality control in aluminium wire road production. Led the team of 6 to develop a ml-powered app that predicts and control parameters of aluminium wire rod using a regression-based supermodel. Reduced the internet bandwidth requirement to 20% by providing an option to run the model locally on the mobile device using flutter Tflite.',
+    period: 'October 2024 - December 2024',
+    technologies: ['ReactJS', 'Flutter', 'ExpressJS', 'Python', 'SQLite', 'FastAPI', 'Firebase', 'Docker'],
+    source: 'https://github.com/TejasGoyal0/sih-2024',
   },
   {
-    name: 'Cal Buddy',
+    name: 'Wiranium',
     description:
-      'Developed an AI-powered calendar assistant capable of natural language scheduling and context-aware task management. Optimized LLM context window usage for efficient long-term memory.',
-    period: 'September 2024 - October 2024',
-    technologies: ['Next.js', 'TypeScript', 'CopilotKit', 'Appwrite', 'Vector DB'],
-    website: 'https://calbuddy.com',
-    source: 'https://github.com/username/calbuddy',
-  },
-  {
-    name: 'BU News',
-    description:
-      'Engineered a verified news distribution platform for university campuses to combat misinformation. Implemented role-based access control and real-time content moderation.',
-    period: 'April 2023 - March 2023',
-    technologies: ['Java', 'Android SDK', 'Firebase', 'NoSQL'],
-    website: 'https://play.google.com/store/apps/details?id=com.bunews',
-    source: 'https://github.com/username/bunews',
-  },
-  {
-    name: 'Asclepius',
-    description:
-      'Built a desktop-based inventory management system for healthcare centers. Designed a normalized SQLite database schema to handle thousands of medicine records efficiently.',
-    period: 'Dec 2022 - Jan 2023',
-    technologies: ['Python', 'Tkinter', 'SQLite', 'MVC Architecture'],
-    source: 'https://github.com/username/asclepius',
+      'A return and refund management solution driven by data analysis. Built an algorithm to track user activity on ecom apps and flag users that exploit returns and exchange policies. Used Render to host the algorithm script and allowed store admins to set decision parameters making it 3X more scalable.',
+    period: 'December 2023 - January 2024',
+    technologies: ['Python', 'Flask', 'Remix', 'GraphQL', 'Polaris UI', 'TypeScript'],
+    source: 'https://github.com/TejasGoyal0/refuse',
   },
 ]
 

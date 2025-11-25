@@ -16,36 +16,15 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
-    company: 'Appwrite',
-    role: 'Platform Engineer',
-    period: 'December 2024 - Present',
+    company: 'Pocketbud Fintech',
+    role: 'Product Intern',
+    period: 'March 2025 - August 2025',
     points: [
-      'Promoted to Full-time Platform Engineer after a successful internship, taking ownership of core infrastructure components.',
-      'Led the development of Synapse, a high-performance SDK for remote serverless operating systems, reducing latency by 40%.',
-      'Authored and merged over 200+ PRs, contributing to critical features like Figma OAuth integration and CLI type generation.',
-      'Optimized image transformation pipelines, resulting in a 25% reduction in processing costs.',
+      'Designed and developed an admin panel to manage paid subscriptions and extract actionable insights.',
+      'Built the panel using HTML, CSS, JavaScript, ReactJS, ExpressJS, NodeJS, and GitHub.',
+      'Shipped multiple beta features leveraging design and frontend development skills.',
     ],
-    website: 'https://appwrite.io',
-  },
-  {
-    company: 'Skillarena',
-    role: 'Backend Developer',
-    period: 'July 2024 - September 2024',
-    points: [
-      'Re-architected legacy backend systems using the MERN stack, improving system stability and uptime to 99.9%.',
-      'Engineered a real-time chat infrastructure using WebSockets and FastAPI, supporting 10k+ concurrent connections.',
-    ],
-    website: 'https://skillarena.com',
-  },
-  {
-    company: 'Clearmind AI',
-    role: 'Fullstack Developer',
-    period: 'October 2023 - December 2023',
-    points: [
-      'Implemented an intelligent recommendation engine using collaborative filtering, increasing user engagement by 15%.',
-      'Integrated Stripe payment gateway with robust webhook handling, ensuring 100% transaction reliability.',
-    ],
-    website: 'https://clearmind.ai',
+    website: 'https://pocketbud.in',
   },
 ]
 

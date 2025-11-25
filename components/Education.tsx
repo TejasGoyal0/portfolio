@@ -14,16 +14,16 @@ interface EducationItem {
 
 const education: EducationItem[] = [
   {
-    institution: 'Bennett University',
-    degree: "Bachelor's of Technology in Computer Science Engineering",
-    period: '2022 - 2026',
-    details: '9.71 CGPA',
+    institution: 'Chandigarh University',
+    degree: "B.E. in Computer Science and Engineering",
+    period: 'August 2022 - June 2026',
+    details: 'CGPA: 7.07/10',
   },
   {
-    institution: 'Bharti Public School',
-    degree: 'Senior Secondary (CBSE)',
-    period: '2010 - 2022',
-    details: 'X - 91.2% | XII - 89.5%',
+    institution: 'Spangle Public School, Sriganganagar, Rajasthan',
+    degree: '2022 Class XII in Science, CBSE Board',
+    period: 'April 2021 - March 2022',
+    details: 'Score: 70%',
   },
 ]
 

@@ -39,7 +39,7 @@ export default function Navigation() {
           transition-all duration-300 flex items-center justify-between
         `}>
           <a href="#" className="text-xl font-bold tracking-tight font-heading">
-            YN<span className="text-accent">.</span>
+            TG<span className="text-accent">.</span>
           </a>
 
           {/* Desktop Menu */}

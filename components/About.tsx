@@ -39,14 +39,14 @@ export default function About() {
 
             <div className="relative z-10 space-y-6 text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
               <p>
-                I am <span className="font-semibold text-slate-900 dark:text-white">Your Name</span>, a{' '}
-                <span className="font-semibold text-accent">Platform Engineer</span> with a strong foundation in building scalable, distributed systems. My expertise lies in designing robust backend architectures and optimizing cloud infrastructure for performance and reliability.
+                I am <span className="font-semibold text-slate-900 dark:text-white">Tejas Goyal</span>, a{' '}
+                <span className="font-semibold text-accent">Software Engineer</span> currently pursuing my B.E. in Computer Science and Engineering at Chandigarh University. I specialize in building robust backend systems, developer tools, and high-performance web applications.
               </p>
               <p>
-                Beyond code, I am deeply interested in <span className="font-semibold text-slate-900 dark:text-white">System Design</span> and <span className="font-semibold text-slate-900 dark:text-white">Artificial Intelligence</span>. I actively contribute to open-source projects and enjoy solving complex engineering challenges that require a deep understanding of computer science fundamentals.
+                My expertise spans across <span className="font-semibold text-slate-900 dark:text-white">full-stack development</span> with technologies like TypeScript, JavaScript, React.js, Next.js, and Node.js. I'm passionate about creating scalable solutions and have hands-on experience with modern tools like MongoDB, MySQL, Firebase, and Docker.
               </p>
               <p>
-                I thrive in collaborative environments where I can drive technical decisions, mentor peers, and deliver high-impact solutions that align with business goals.
+                I thrive in collaborative environments where I can leverage my design and frontend development skills to deliver high-impact solutions. I'm always eager to learn new technologies and solve complex engineering challenges that push the boundaries of what's possible.
               </p>
             </div>
           </motion.div>

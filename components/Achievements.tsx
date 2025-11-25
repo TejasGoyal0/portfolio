@@ -6,12 +6,10 @@ import { useRef } from 'react'
 import { Trophy } from 'lucide-react'
 
 const achievements = [
-  'Summer Immersion in Vietnam',
-  'Github Constellation',
-  'Hackaccino',
-  'HackWithDelhi',
-  'HackCBS',
-  'Luminous TechnoX Hackathon',
+  'Winner of Smart India Hackathon 2024',
+  'Qualified Goldman Sachs Aptitude Test',
+  'Grabbed Top 10 Position in IIT Delhi\'s National Hackathon',
+  'Shortlisted for Grand Finale in MuHackX 2.0 among 1200 participants',
 ]
 
 export default function Achievements() {

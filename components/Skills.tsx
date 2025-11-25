@@ -5,18 +5,18 @@ import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 const skills = [
-  'Next.js',
   'TypeScript',
+  'JavaScript',
+  'SQL',
+  'Next.js',
+  'Svelte',
+  'React.js',
   'Node.js',
-  'Python',
-  'Postgres',
-  'Docker',
-  'Kubernetes',
-  'Appwrite',
-  'React',
-  'Tailwind CSS',
+  'ExpressJS',
+  'FastAPI',
   'MongoDB',
-  'Redis',
+  'MySQL',
+  'Docker',
 ]
 
 export default function Skills() {

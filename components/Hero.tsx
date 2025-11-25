@@ -48,12 +48,10 @@ export default function Hero() {
           </motion.div>
 
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tight mb-6 leading-[1.1]">
-            Engineering <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-slate-400">
-              Scalable
-            </span> <br />
+            Hello , I'm <br />
+
             <span className="relative inline-block">
-              Solutions
+              Tejas Goyal
               <motion.svg
                 className="absolute w-full h-3 -bottom-1 left-0 text-accent opacity-60"
                 viewBox="0 0 100 10"
@@ -68,7 +66,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg sm:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-lg leading-relaxed">
-            I'm <span className="font-semibold text-slate-900 dark:text-white">Your Name</span>, a software engineer specialized in building robust backend systems, cloud infrastructure, and high-performance web applications.
+            a software engineer that specializes in building robust backend systems,dev tools, and high-performance web applications.
           </p>
 
           <div className="flex flex-wrap gap-4">
@@ -89,60 +87,36 @@ export default function Hero() {
           </div>
 
           <div className="mt-12 flex items-center gap-6 text-slate-500 dark:text-slate-400">
-            <a href="#" className="hover:text-accent transition-colors"><Github size={24} /></a>
-            <a href="#" className="hover:text-accent transition-colors"><Linkedin size={24} /></a>
-            <a href="#" className="hover:text-accent transition-colors"><Mail size={24} /></a>
+            <a href="https://github.com/TejasGoyal0" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors"><Github size={24} /></a>
+            <a href="https://www.linkedin.com/in/tejas-goyal-862017246/" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors"><Linkedin size={24} /></a>
+            <a href="mailto:tejasgoya72@gmail.com" className="hover:text-accent transition-colors"><Mail size={24} /></a>
           </div>
         </motion.div>
 
         {/* Visual Content */}
-        <div className="relative hidden lg:block h-[600px]">
+        <div className="relative hidden lg:block h-[600px] flex items-center justify-center">
           <motion.div
-            style={{ y: y1, x: mousePosition.x * 20, rotate: mousePosition.x * 5 }}
-            className="absolute top-10 right-10 w-72 h-96 bg-slate-200 dark:bg-slate-800 rounded-2xl rotate-6 border border-slate-300 dark:border-slate-700 shadow-2xl z-10 overflow-hidden"
+            initial={{ opacity: 0, scale: 0.8, rotate: -10 }}
+            animate={{ opacity: 1, scale: 1, rotate: 3 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="relative w-[400px] h-[500px] rounded-2xl overflow-hidden border-4 border-white dark:border-slate-800 shadow-2xl group"
           >
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-100 to-slate-300 dark:from-slate-800 dark:to-slate-900 opacity-50" />
-            <div className="p-6 font-mono text-xs text-slate-600 dark:text-slate-400">
-              <div className="mb-2 text-blue-500">// System Architecture</div>
-              <div className="space-y-1">
-                <div>interface SystemConfig {'{'}</div>
-                <div className="pl-4">scale: <span className="text-purple-500">'auto'</span>;</div>
-                <div className="pl-4">region: <span className="text-green-500">'us-east-1'</span>;</div>
-                <div className="pl-4">uptime: <span className="text-orange-500">99.99</span>;</div>
-                <div>{'}'}</div>
-              </div>
-            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+            <img
+              src="/hero-image.jpg"
+              alt="Tejas Goyal"
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            />
           </motion.div>
 
+          {/* Decorative elements */}
           <motion.div
-            style={{ y: y2, x: mousePosition.x * -20, rotate: mousePosition.x * -5 }}
-            className="absolute top-32 right-48 w-80 h-80 bg-white dark:bg-[#0A0A0A] rounded-2xl -rotate-12 border border-slate-200 dark:border-slate-800 shadow-xl z-20 p-6 glass-card"
-          >
-            <div className="flex items-center justify-between mb-8">
-              <div className="flex gap-2">
-                <div className="w-3 h-3 rounded-full bg-red-500" />
-                <div className="w-3 h-3 rounded-full bg-yellow-500" />
-                <div className="w-3 h-3 rounded-full bg-green-500" />
-              </div>
-              <div className="text-xs font-mono text-slate-400">api.ts</div>
-            </div>
-            <div className="space-y-3 font-mono text-sm">
-              <div className="text-purple-500">class <span className="text-yellow-500">Engineer</span> <span className="text-slate-600 dark:text-slate-400">implements</span> <span className="text-yellow-500">ProblemSolver</span> {'{'}</div>
-              <div className="pl-4 text-slate-600 dark:text-slate-400">
-                <span className="text-blue-500">public</span> stack = [
-              </div>
-              <div className="pl-8 text-green-500">'TypeScript', 'Go', 'AWS'</div>
-              <div className="pl-4 text-slate-600 dark:text-slate-400">];</div>
-              <div className="pl-4 text-slate-600 dark:text-slate-400">
-                <span className="text-blue-500">build</span>() {'{'}
-              </div>
-              <div className="pl-8 text-slate-600 dark:text-slate-400">
-                return <span className="text-orange-500">new</span> <span className="text-yellow-500">Solution</span>();
-              </div>
-              <div className="pl-4 text-slate-600 dark:text-slate-400">{'}'}</div>
-              <div className="text-slate-600 dark:text-slate-400">{'}'}</div>
-            </div>
-          </motion.div>
+            initial={{ opacity: 0, rotate: 10 }}
+            animate={{ opacity: 1, rotate: -6 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] h-[520px] border-2 border-accent/30 rounded-2xl -z-10"
+          />
+          <div className="absolute -bottom-10 -right-10 w-64 h-64 bg-accent/20 rounded-full blur-3xl -z-20" />
         </div>
       </div>
     </section>
